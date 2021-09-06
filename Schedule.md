@@ -9,3 +9,6 @@ Schedule:
 09/02/21
  * I've made my first contribution towards the "Beef up user management page" ticket assigned to me.
 PR URL: https://github.com/jass2/historyforge-1/commit/3c21398b5168c8935335014cf976a9a4ccfdabcb
+
+09/06/21
+ * Sr Developer gave me some feedback on my first commit, specifically to gut the default search procedure that came from the parent-project of HistoryForge, MapWriter, and to replace it with a Ransack-managed search form to allow for better readability & performance. 
