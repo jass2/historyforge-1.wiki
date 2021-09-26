@@ -19,3 +19,8 @@ Commit link: https://github.com/jass2/historyforge-1/commit/c58f38b20b383dc81653
  * Search Form has been upgraded to include enabled users, roles are now disabled to the administrator via tooltip. PR created for ticket here:
 
 https://github.com/historyforge/historyforge/pull/40
+
+09/25/21
+ * the Previous PR accepted! Long absence due to lack of access to machine. Caught back up in the last couple of days and implemented UID authentication through facebook via OmniAuth. Also began exploring converting .erb frontend rails files to .slim. 
+
+commit with prelim authentication & packed image button listener: https://github.com/jass2/historyforge-1/commit/a64ce57983968912e0cd2c04e433b7350f2582fa
