@@ -28,3 +28,5 @@ commit with prelim authentication & packed image button listener: https://github
 10/11/21
 
 Machine I was completing dev work on was damaged & had to be sent away for repair. The previous implementation of OmniAuth facebook was incomplete since it did not accurately update Facebook API keys during runtime. When diagnosing the problem, I ran down multiple incorrect avenues in the rails framework & am working to resolve the authentication issue. 
+
+commit link: https://github.com/jass2/historyforge-1/commit/6b3eafe002a7da7d41f30b5bee6ec0e43cfb2247
