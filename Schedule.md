@@ -24,3 +24,7 @@ https://github.com/historyforge/historyforge/pull/40
  * the Previous PR accepted! Long absence due to lack of access to machine. Caught back up in the last couple of days and implemented UID authentication through facebook via OmniAuth. Also began exploring converting .erb frontend rails files to .slim. 
 
 commit with prelim authentication & packed image button listener: https://github.com/jass2/historyforge-1/commit/a64ce57983968912e0cd2c04e433b7350f2582fa
+
+10/11/21
+
+Machine I was completing dev work on was damaged & had to be sent away for repair. The previous implementation of OmniAuth facebook was incomplete since it did not accurately update Facebook API keys during runtime. When diagnosing the problem, I ran down multiple incorrect avenues in the rails framework & am working to resolve the authentication issue. 
