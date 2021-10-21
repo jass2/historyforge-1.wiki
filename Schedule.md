@@ -39,4 +39,5 @@ An amusing link to an issue I had and overcame:
 https://stackoverflow.com/questions/58802767/no-proceed-anyway-option-on-neterr-cert-invalid-in-chrome-on-macos
 
 commit link:
+https://github.com/jass2/historyforge-1/commit/2c2d12054efa306d9c4ba27beea78812c11616e8
  
