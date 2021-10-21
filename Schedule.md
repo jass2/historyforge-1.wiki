@@ -30,3 +30,13 @@ commit with prelim authentication & packed image button listener: https://github
 Machine I was completing dev work on was damaged & had to be sent away for repair. The previous implementation of OmniAuth facebook was incomplete since it did not accurately update Facebook API keys during runtime. When diagnosing the problem, I ran down multiple incorrect avenues in the rails framework & am working to resolve the authentication issue. 
 
 commit link: https://github.com/jass2/historyforge-1/commit/6b3eafe002a7da7d41f30b5bee6ec0e43cfb2247
+
+10/21/21
+
+Slow going as of late. Until further clarification, I'm keeping Facebook Key credentials as environment variables instead of attributes in a settings table server-side due to update issues. Marching on, I've had to setup a mock facebook app to catch authenticated users in a test environment to generate fake usernames for new users exclusive to facebook login. Facebook's app vetting requires https & signed certs, so mocking them in development has been a bit of a challenge. For the time being, I've created personal keys with SSL, which will likely need to be replaced once the project hits development with these changes.
+
+An amusing link to an issue I had and overcame: 
+https://stackoverflow.com/questions/58802767/no-proceed-anyway-option-on-neterr-cert-invalid-in-chrome-on-macos
+
+commit link:
+ 
