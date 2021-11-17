@@ -40,4 +40,11 @@ https://stackoverflow.com/questions/58802767/no-proceed-anyway-option-on-neterr-
 
 commit link:
 https://github.com/jass2/historyforge-1/commit/2c2d12054efa306d9c4ba27beea78812c11616e8
+
+11/17/21
+
+Implemented ticket to assign different annotations between map overlays to buildings. Previously all possible map annotations were contained in a single text body field in the building model, I created a new model to assign an annotation between building and map layer. 
+
+commit & PR link:
+https://github.com/historyforge/historyforge/pull/65/files
  
