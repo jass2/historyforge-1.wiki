@@ -41,6 +41,16 @@ https://stackoverflow.com/questions/58802767/no-proceed-anyway-option-on-neterr-
 commit link:
 https://github.com/jass2/historyforge-1/commit/2c2d12054efa306d9c4ba27beea78812c11616e8
 
+
+** time taken off here for other classes, notably, the beta release of 636 project ;) tests were completed over the course of the first week of november**
+
+11/09/21
+
+Since implementing the Facebook login feature via SSL, I've written up rspec capybara tests in the rails dev environment. These tests took a long time to read through but are very cool since they deploy a chromium browser and you can watch the text execute/interact with the webpage in real time. The current PR for Facebook sign in is pending. Since there are many production environments of HF, it makes sense this ticket needs extra time to make sure it's correct. 
+
+PR link:
+https://github.com/historyforge/historyforge/pull/59
+
 11/17/21
 
 Implemented ticket to assign different annotations between map overlays to buildings. Previously all possible map annotations were contained in a single text body field in the building model, I created a new model to assign an annotation between building and map layer. 
